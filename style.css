@@ -319,6 +319,7 @@ h1 .hero-pink { color: var(--bubblegum); }
 .impact-category-heading .eyebrow { margin-bottom: 3px; }
 .impact-category-heading h3 { margin: 0; font-size: 1.55rem; }
 .impact-goal-card { display: grid; grid-template-columns: 140px 1fr; gap: 24px; padding: 24px; border: 1px solid #eee2df; border-radius: 19px; background: white; box-shadow: 0 7px 23px rgba(70,40,60,.045); }
+.impact-goal-card-full { grid-template-columns: 1fr; }
 .impact-goal-card + .impact-goal-card { margin-top: 12px; }
 .impact-goal-date { align-self: start; padding: 9px 12px; border-radius: 999px; background: #fff1e9; color: var(--berry-ink); font-size: .75rem; font-weight: 700; text-align: center; }
 .impact-goal-date strong { display: block; font-family: Fredoka, sans-serif; font-size: 1.06rem; }
